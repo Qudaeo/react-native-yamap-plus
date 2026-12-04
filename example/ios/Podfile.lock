@@ -1992,7 +1992,7 @@ PODS:
     - React-perflogger (= 0.89.0-rc.5)
     - ReactNativeDependencies
   - ReactNativeDependencies (0.89.0-rc.5)
-  - RNYamap (6.13.0):
+  - RNYamap (6.13.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2014,11 +2014,11 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - YandexMapsMobile (= 4.42.0-full)
+    - YandexMapsMobile (= 4.45.0-full)
     - Yoga
   - SocketRocket (0.7.1):
     - ReactNativeDependencies
-  - YandexMapsMobile (4.42.0-full)
+  - YandexMapsMobile (4.45.0-full)
   - Yoga (0.0.0):
     - React-Core-prebuilt
 
@@ -2378,9 +2378,9 @@ SPEC CHECKSUMS:
   ReactCodegen: 681197abe1bcaab51c1fa91cec7366fccd740408
   ReactCommon: 39acc9d5364cb5cc2a8da2cc1dc62c7cfa959bd9
   ReactNativeDependencies: a7331e9e71030424ff39a876857d0f565c34f9a9
-  RNYamap: bdd4d68bcc65937a048f6d556e5b11091c9d7ab6
+  RNYamap: 83272e212573249bcd70f7b677418ad36914e1d5
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
-  YandexMapsMobile: 4a8373e97ea85fecde5d04bfde2d05bb365e7ee2
+  YandexMapsMobile: 97cdfcab6a23c0054f7f2b240d20858fd5c762af
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
 PODFILE CHECKSUM: 5b66a15e9a227b40738dfa5b086cc6d482ec5fce

@@ -43,7 +43,7 @@ Native props use `CodegenTypes.*`, not raw types. Omit `children` — render cus
 
 **Callbacks pattern:** command takes a callback → `CallbacksManager.addCallback` returns a guid → native command carries `{id}` → native emits an event with the same `id` → `CallbacksManager.call(id, ...)` fires and deletes it. Follow this for any new one-shot async command.
 
-**MapKit SDK version is pinned in two places** — `RNYamap.podspec` (4.42.0) *and* `android/gradle.properties` (`YamapPlus_mapsMobileFullVersion` / `YamapPlus_mapsMobileLiteVersion`). Bump both in one commit; the repo history shows them changed as a pair.
+**MapKit SDK version is pinned in two places** — `RNYamap.podspec` (4.45.0) *and* `android/gradle.properties` (`YamapPlus_mapsMobileFullVersion` / `YamapPlus_mapsMobileLiteVersion`). Bump both in one commit; the repo history shows them changed as a pair.
 
 ## Code style
 
