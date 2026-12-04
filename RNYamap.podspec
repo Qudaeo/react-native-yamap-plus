@@ -12,6 +12,9 @@ Pod::Spec.new do |s|
     s.source       = { :git => "https://github.com/author/RNYamap.git", :tag => "master" }
     s.source_files = "ios/**/*.{h,m,mm,cpp}"
 
+    # YandexMapsMobile headers ship broken doc comments (-Wdocumentation noise)
+    s.compiler_flags = "$(inherited) -Wno-documentation"
+
     s.static_framework = true
 
     if ENV['USE_YANDEX_MAPS_LITE'] == '1' then
