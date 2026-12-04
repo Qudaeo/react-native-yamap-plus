@@ -15,7 +15,7 @@ import com.yandex.runtime.Error
 import ru.yamap.utils.Callback
 
 class YandexMapSearchClient : MapSearchClient {
-    private val searchManager: SearchManager = SearchFactory.getInstance().createSearchManager(SearchManagerType.COMBINED)
+    private val searchManager: SearchManager = SearchFactory.getInstance().createSearchManager(SearchManagerType.ONLINE)
 
     private fun transformResponse(searchResponse: Response, options: SearchOptions): MapSearchItem {
         val result = MapSearchItem()

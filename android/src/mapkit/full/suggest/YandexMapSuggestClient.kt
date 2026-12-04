@@ -17,7 +17,7 @@ import ru.yamap.utils.Callback
 import ru.yamap.utils.PointUtil
 
 class YandexMapSuggestClient : MapSuggestClient {
-    private val _searchManager = SearchFactory.getInstance().createSearchManager(SearchManagerType.COMBINED)
+    private val _searchManager = SearchFactory.getInstance().createSearchManager(SearchManagerType.ONLINE)
     private val _suggestOptions = SuggestOptions()
     private var _suggestSession: SuggestSession? = null
 
