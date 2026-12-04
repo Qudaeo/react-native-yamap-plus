@@ -93,7 +93,7 @@ class CircleView(context: Context?) : ViewGroup(context), MapObjectTapListener, 
     }
 
     override fun onMapObjectTap(mapObject: MapObject, point: Point): Boolean {
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(YamapCirclePressEvent(getSurfaceId(context), id))
 
         return _handled

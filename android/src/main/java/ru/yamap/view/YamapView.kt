@@ -150,7 +150,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
             positionToJSON(position, CameraUpdateReason.valueOf("APPLICATION"), true)
         eventData.putString("id", getCameraPositionId)
 
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(GetCameraPositionEvent(
             getSurfaceId(context),
             id,
@@ -159,7 +159,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
     }
 
     fun emitVisibleRegionToJS(getVisibleRegionId: String?) {
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(GetVisibleRegionEvent(
             getSurfaceId(context),
             id,
@@ -185,7 +185,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
         eventData.putString("id", getWorldToScreenPointsId)
         eventData.putArray("screenPoints", screenPoints)
 
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(GetWorldToScreenPointsEvent(
             getSurfaceId(context),
             id,
@@ -211,7 +211,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
         eventData.putString("id", getScreenToWorldPointsId)
         eventData.putArray("worldPoints", worldPoints)
 
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(GetScreenToWorldPointsEvent(
             getSurfaceId(context),
             id,
@@ -587,7 +587,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
     ) {
         val positionStart = positionToJSON(cameraPosition, reason, finished)
 
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(CameraPositionChangeEvent(
             getSurfaceId(context),
             id,
@@ -606,7 +606,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
     }
 
     override fun onMapTap(map: com.yandex.mapkit.map.Map, point: Point) {
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(YamapPressEvent(
             getSurfaceId(context),
             id,
@@ -615,7 +615,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
     }
 
     override fun onMapLongTap(map: com.yandex.mapkit.map.Map, point: Point) {
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(YamapLongPressEvent(
             getSurfaceId(context),
             id,
@@ -624,7 +624,7 @@ open class YamapView(context: Context?) : MapView(context), UserLocationObjectLi
     }
 
     override fun onMapLoaded(statistics: MapLoadStatistics) {
-        val eventDispatcher = UIManagerHelper.getEventDispatcherForReactTag(context as ThemedReactContext, id)
+        val eventDispatcher = UIManagerHelper.getEventDispatcher(context as ThemedReactContext)
         eventDispatcher?.dispatchEvent(MapLoadedEvent(
             getSurfaceId(context),
             id,

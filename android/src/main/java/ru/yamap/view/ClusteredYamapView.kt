@@ -274,7 +274,7 @@ class ClusteredYamapView(context: Context?) : YamapView(context), ClusterListene
         if (mapObject !is PlacemarkMapObject) return false
         val index = imperativeIndexMap[mapObject] ?: return false
         val themedContext = context as? ThemedReactContext ?: return false
-        val dispatcher = UIManagerHelper.getEventDispatcherForReactTag(themedContext, id) ?: return false
+        val dispatcher = UIManagerHelper.getEventDispatcher(themedContext) ?: return false
         dispatcher.dispatchEvent(
             YamapClusterPlacemarkPressEvent(
                 getSurfaceId(themedContext),
@@ -320,7 +320,7 @@ class ClusteredYamapView(context: Context?) : YamapView(context), ClusterListene
                 canvas.drawText(
                     text,
                     (clusterWidth / 2 + clusterTextXOffset).toFloat(),
-                    (clusterHeight / 2 - (textMetrics.ascent + textMetrics.descent) / 2 + clusterTextYOffset).toFloat(),
+                    (clusterHeight / 2 - (textMetrics.ascent + textMetrics.descent) / 2 + clusterTextYOffset),
                     textPaint
                 );
 
